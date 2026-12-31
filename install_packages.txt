@@ -1,4 +1,3 @@
-stow
 git
 bitwarden
 kate
