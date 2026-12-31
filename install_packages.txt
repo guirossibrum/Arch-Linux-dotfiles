@@ -1,5 +1,0 @@
-git
-bitwarden
-kate
-lmstudio
-yazi
